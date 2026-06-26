@@ -1,8 +1,9 @@
-import './style.css'
-const GEMINI_KEY = import.meta.env.VITE_GEMINI; 
-const interests:string[]=["Realistic","Investigative","Artistic","Social","Enterprising","Conventional"];
 
-console.log(`Gemini Key ${GEMINI_KEY}`);
+import './style.css'
+const imported_module = await import('./imports.ts');
+await imported_module.job_titles_loaded;
+
+const { interests, job_titles } = imported_module;
 
 const MIN_VALUE=0;
 const MAX_VALUE=20;
@@ -44,7 +45,16 @@ function setup_inputs()
     input_div.appendChild(label);
     label.htmlFor=interest_lower;
   }
+
+  console.log(job_titles.length);
+  for(let i=0;i<job_titles.length;i++)
+  {
+    let option:HTMLOptionElement=document.createElement("option");
+    jobs_datalist.appendChild(option);
+    option.value=job_titles[i];
+  }
 }
+let jobs_datalist=document.getElementById("jobs") as HTMLDataListElement;
 let onet_div=document.getElementById("onet_div") as HTMLDivElement;
 setup_inputs();
 
