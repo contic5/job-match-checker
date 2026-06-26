@@ -1,0 +1,16 @@
+main
+{
+  max-width: 800px;
+  margin: auto;
+  background-color: antiquewhite;
+  padding: 10px;
+  min-height: 100vh;
+}
+input
+{
+  max-width: 400px;
+}
+body
+{
+  background-color: rgb(72, 68, 68);
+}

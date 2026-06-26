@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>job-match-checker</title>
+  </head>
+  <body>
+  <main>
+  <h1>Job Match Checker</h1>
+
+  <form id="job_form">
+
+  <h2>Target Job</h2>
+  <div class="form-floating mb-3">
+  <input type="email" class="form-control" id="target_job" placeholder="Target JOb">
+  <label for="target_job">Target Job</label>
+  </div>
+
+  <h2>O*NET Interest Profiler Scores</h2>
+  <div id="onet_div"></div>
+
+  <button id="submit_button" type="submit">Submit</button>
+  </form>
+
+  </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script type="module" src="/src/setup_inputs.ts"></script>
+  <script type="module">
+  import handle_submit from "/src/handle_inputs.ts";
+
+  const form = document.getElementById("job_form");
+  if (form) {
+    form.addEventListener("submit", (event) => {
+      handle_submit(event);
+    });
+  }
+  </script>
+  </body>
+</html>
