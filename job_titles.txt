@@ -1,0 +1,831 @@
+Accountants and Auditor
+Actor
+Actuarie
+Acupuncturist
+Adhesive Bonding Machine Operators and Tender
+Administrative Law Judges, Adjudicators, and Hearing Officer
+Administrative Services Manager
+Adult Basic Education, Adult Secondary Education, and English As A Second Language Instructor
+Advertising and Promotions Manager
+Advertising Sales Agent
+Aerospace Engineering and Operations Technologists and Technician
+Aerospace Engineer
+Agents and Business Managers of Artists, Performers, and Athlete
+Agricultural Engineer
+Agricultural Equipment Operator
+Agricultural Inspector
+Agricultural Sciences Teachers, Postsecondar
+Agricultural Technician
+Agricultural Workers, All Othe
+Air Traffic Controller
+Aircraft Cargo Handling Supervisor
+Aircraft Mechanics and Service Technician
+Aircraft Service Attendant
+Aircraft Structure, Surfaces, Rigging, and Systems Assembler
+Airfield Operations Specialist
+Airline Pilots, Copilots, and Flight Engineer
+Ambulance Drivers and Attendants, Except Emergency Medical Technician
+Amusement and Recreation Attendant
+Anesthesiologist
+Animal Breeder
+Animal Caretaker
+Animal Control Worker
+Animal Scientist
+Animal Trainer
+Anthropologists and Archeologist
+Anthropology and Archeology Teachers, Postsecondar
+Arbitrators, Mediators, and Conciliator
+Architects, Except Landscape and Nava
+Architectural and Civil Drafter
+Architectural and Engineering Manager
+Architecture Teachers, Postsecondar
+Archivist
+Area, Ethnic, and Cultural Studies Teachers, Postsecondar
+Art Director
+Art, Drama, and Music Teachers, Postsecondar
+Artists and Related Workers, All Othe
+Astronomer
+Athletes and Sports Competitor
+Athletic Trainer
+Atmospheric and Space Scientist
+Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondar
+Audio and Video Technician
+Audiologist
+Audiovisual Equipment Installers and Repairer
+Automotive and Watercraft Service Attendant
+Automotive Body and Related Repairer
+Automotive Glass Installers and Repairer
+Automotive Service Technicians and Mechanic
+Avionics Technician
+Baggage Porters and Bellhop
+Bailiff
+Baker
+Barber
+Bartender
+Bicycle Repairer
+Bill and Account Collector
+Billing and Posting Clerk
+Biochemists and Biophysicist
+Bioengineers and Biomedical Engineer
+Biological Science Teachers, Postsecondar
+Biological Scientists, All Othe
+Biological Technician
+Boilermaker
+Bookkeeping, Accounting, and Auditing Clerk
+Brickmasons and Blockmason
+Bridge and Lock Tender
+Broadcast Announcers and Radio Disc Jockey
+Broadcast Technician
+Brokerage Clerk
+Budget Analyst
+Building Cleaning Workers, All Othe
+Bus and Truck Mechanics and Diesel Engine Specialist
+Bus Drivers, Schoo
+Bus Drivers, Transit and Intercit
+Business Operations Specialists, All Othe
+Business Teachers, Postsecondar
+Butchers and Meat Cutter
+Buyers and Purchasing Agent
+Cabinetmakers and Bench Carpenter
+Calibration Technologists and Technician
+Camera and Photographic Equipment Repairer
+Camera Operators, Television, Video, and Fil
+Captains, Mates, and Pilots of Water Vessel
+Cardiologist
+Cardiovascular Technologists and Technician
+Career/Technical Education Teachers, Middle Schoo
+Career/Technical Education Teachers, Postsecondar
+Career/Technical Education Teachers, Secondary Schoo
+Cargo and Freight Agent
+Carpenter
+Carpet Installer
+Cartographers and Photogrammetrist
+Cashier
+Cement Masons and Concrete Finisher
+Chefs and Head Cook
+Chemical Engineer
+Chemical Equipment Operators and Tender
+Chemical Plant and System Operator
+Chemical Technician
+Chemistry Teachers, Postsecondar
+Chemist
+Chief Executive
+Child, Family, and School Social Worker
+Childcare Worker
+Chiropractor
+Choreographer
+Civil Engineering Technologists and Technician
+Civil Engineer
+Claims Adjusters, Examiners, and Investigator
+Cleaners of Vehicles and Equipmen
+Cleaning, Washing, and Metal Pickling Equipment Operators and Tender
+Clerg
+Clinical and Counseling Psychologist
+Clinical Laboratory Technologists and Technician
+Coaches and Scout
+Coating, Painting, and Spraying Machine Setters, Operators, and Tender
+Coil Winders, Tapers, and Finisher
+Coin, Vending, and Amusement Machine Servicers and Repairer
+Commercial and Industrial Designer
+Commercial Diver
+Commercial Pilot
+Communications Equipment Operators, All Othe
+Communications Teachers, Postsecondar
+Community and Social Service Specialists, All Othe
+Community Health Worker
+Compensation and Benefits Manager
+Compensation, Benefits, and Job Analysis Specialist
+Compliance Officer
+Computer and Information Research Scientist
+Computer and Information Systems Manager
+Computer Hardware Engineer
+Computer Network Architect
+Computer Network Support Specialist
+Computer Numerically Controlled Tool Operator
+Computer Numerically Controlled Tool Programmer
+Computer Occupations, All Othe
+Computer Programmer
+Computer Science Teachers, Postsecondar
+Computer Systems Analyst
+Computer User Support Specialist
+Computer, Automated Teller, and Office Machine Repairer
+Concierge
+Conservation Scientist
+Construction and Building Inspector
+Construction Laborer
+Construction Manager
+Continuous Mining Machine Operator
+Control and Valve Installers and Repairers, Except Mechanical Doo
+Conveyor Operators and Tender
+Cooks, All Othe
+Cooks, Fast Foo
+Cooks, Institution and Cafeteri
+Cooks, Private Househol
+Cooks, Restauran
+Cooks, Short Orde
+Cooling and Freezing Equipment Operators and Tender
+Correctional Officers and Jailer
+Correspondence Clerk
+Cost Estimator
+Costume Attendant
+Counselors, All Othe
+Counter and Rental Clerk
+Couriers and Messenger
+Court Reporters and Simultaneous Captioner
+Court, Municipal, and License Clerk
+Craft Artist
+Crane and Tower Operator
+Credit Analyst
+Credit Authorizers, Checkers, and Clerk
+Credit Counselor
+Crematory Operator
+Criminal Justice and Law Enforcement Teachers, Postsecondar
+Crossing Guards and Flagger
+Crushing, Grinding, and Polishing Machine Setters, Operators, and Tender
+Curator
+Customer Service Representative
+Cutters and Trimmers, Han
+Cutting and Slicing Machine Setters, Operators, and Tender
+Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plasti
+Dancer
+Data Entry Keyer
+Data Scientist
+Database Administrator
+Database Architect
+Demonstrators and Product Promoter
+Dental Assistant
+Dental Hygienist
+Dental Laboratory Technician
+Dentists, All Other Specialist
+Dentists, Genera
+Dermatologist
+Derrick Operators, Oil and Ga
+Designers, All Othe
+Desktop Publisher
+Detectives and Criminal Investigator
+Diagnostic Medical Sonographer
+Dietetic Technician
+Dietitians and Nutritionist
+Dining Room and Cafeteria Attendants and Bartender Helper
+Directors, Religious Activities and Educatio
+Disc Jockeys, Except Radi
+Dishwasher
+Dispatchers, Except Police, Fire, and Ambulanc
+Door-To-Door Sales Workers, News and Street Vendors, and Related Worker
+Drafters, All Othe
+Dredge Operator
+Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plasti
+Driver/Sales Worker
+Drywall and Ceiling Tile Installer
+Earth Drillers, Except Oil and Ga
+Economics Teachers, Postsecondar
+Economist
+Editor
+Education Administrators, All Othe
+Education Administrators, Kindergarten Through Secondar
+Education Administrators, Postsecondar
+Education and Childcare Administrators, Preschool and Daycar
+Education Teachers, Postsecondar
+Educational Instruction and Library Workers, All Othe
+Educational, Guidance, and Career Counselors and Advisor
+Electric Motor, Power Tool, and Related Repairer
+Electrical and Electronic Engineering Technologists and Technician
+Electrical and Electronics Drafter
+Electrical and Electronics Installers and Repairers, Transportation Equipmen
+Electrical and Electronics Repairers, Commercial and Industrial Equipmen
+Electrical and Electronics Repairers, Powerhouse, Substation, and Rela
+Electrical Engineer
+Electrical Power-Line Installers and Repairer
+Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finisher
+Electrician
+Electro-Mechanical and Mechatronics Technologists and Technician
+Electronic Equipment Installers and Repairers, Motor Vehicle
+Electronics Engineers, Except Compute
+Elementary School Teachers, Except Special Educatio
+Elevator and Escalator Installers and Repairer
+Eligibility Interviewers, Government Program
+Embalmer
+Emergency Management Director
+Emergency Medical Technician
+Emergency Medicine Physician
+Engine and Other Machine Assembler
+Engineering Teachers, Postsecondar
+Engineering Technologists and Technicians, Except Drafters, All Othe
+Engineers, All Othe
+English Language and Literature Teachers, Postsecondar
+Entertainers and Performers, Sports and Related Workers, All Othe
+Entertainment and Recreation Managers, Except Gamblin
+Entertainment Attendants and Related Workers, All Othe
+Environmental Engineering Technologists and Technician
+Environmental Engineer
+Environmental Science and Protection Technicians, Including Healt
+Environmental Science Teachers, Postsecondar
+Environmental Scientists and Specialists, Including Healt
+Epidemiologist
+Etchers and Engraver
+Excavating and Loading Machine and Dragline Operators, Surface Minin
+Executive Secretaries and Executive Administrative Assistant
+Exercise Physiologist
+Exercise Trainers and Group Fitness Instructor
+Explosives Workers, Ordnance Handling Experts, and Blaster
+Extraction Workers, All Othe
+Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plasti
+Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fiber
+Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tender
+Fabric and Apparel Patternmaker
+Facilities Manager
+Faller
+Family and Consumer Sciences Teachers, Postsecondar
+Family Medicine Physician
+Farm and Home Management Educator
+Farm Equipment Mechanics and Service Technician
+Farm Labor Contractor
+Farmers, Ranchers, and Other Agricultural Manager
+Farmworkers and Laborers, Crop, Nursery, and Greenhous
+Farmworkers, Farm, Ranch, and Aquacultural Animal
+Fashion Designer
+Fast Food and Counter Worker
+Fence Erector
+Fiberglass Laminators and Fabricator
+File Clerk
+Film and Video Editor
+Financial and Investment Analyst
+Financial Clerks, All Othe
+Financial Examiner
+Financial Manager
+Financial Risk Specialist
+Financial Specialists, All Othe
+Fine Artists, Including Painters, Sculptors, and Illustrator
+Fire Inspectors and Investigator
+Firefighter
+First-Line Supervisors of Construction Trades and Extraction Worker
+First-Line Supervisors of Correctional Officer
+First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Service
+First-Line Supervisors of Farming, Fishing, and Forestry Worker
+First-Line Supervisors of Firefighting and Prevention Worker
+First-Line Supervisors of Food Preparation and Serving Worker
+First-Line Supervisors of Gambling Services Worker
+First-Line Supervisors of Housekeeping and Janitorial Worker
+First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Worker
+First-Line Supervisors of Mechanics, Installers, and Repairer
+First-Line Supervisors of Non-Retail Sales Worker
+First-Line Supervisors of Office and Administrative Support Worker
+First-Line Supervisors of Personal Service Worker
+First-Line Supervisors of Police and Detective
+First-Line Supervisors of Production and Operating Worker
+First-Line Supervisors of Protective Service Workers, All Othe
+First-Line Supervisors of Retail Sales Worker
+First-Line Supervisors of Security Worker
+First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisor
+Fish and Game Warden
+Flight Attendant
+Floor Layers, Except Carpet, Wood, and Hard Tile
+Floor Sanders and Finisher
+Floral Designer
+Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tender
+Food Batchmaker
+Food Cooking Machine Operators and Tender
+Food Preparation and Serving Related Workers, All Othe
+Food Preparation Worker
+Food Processing Workers, All Othe
+Food Science Technician
+Food Scientists and Technologist
+Food Servers, Nonrestauran
+Food Service Manager
+Foreign Language and Literature Teachers, Postsecondar
+Forensic Science Technician
+Forest and Conservation Technician
+Forest and Conservation Worker
+Forest Fire Inspectors and Prevention Specialist
+Forester
+Forestry and Conservation Science Teachers, Postsecondar
+Forging Machine Setters, Operators, and Tenders, Metal and Plasti
+Foundry Mold and Coremaker
+Fundraiser
+Fundraising Manager
+Funeral Attendant
+Funeral Home Manager
+Furnace, Kiln, Oven, Drier, and Kettle Operators and Tender
+Furniture Finisher
+Gambling and Sports Book Writers and Runner
+Gambling Cage Worker
+Gambling Change Persons and Booth Cashier
+Gambling Dealer
+Gambling Manager
+Gambling Service Workers, All Othe
+Gambling Surveillance Officers and Gambling Investigator
+Gas Compressor and Gas Pumping Station Operator
+Gas Plant Operator
+General and Operations Manager
+General Internal Medicine Physician
+Genetic Counselor
+Geographer
+Geography Teachers, Postsecondar
+Geological Technicians, Except Hydrologic Technician
+Geoscientists, Except Hydrologists and Geographer
+Glazier
+Graders and Sorters, Agricultural Product
+Graphic Designer
+Grinding and Polishing Workers, Han
+Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plasti
+Grounds Maintenance Workers, All Othe
+Hairdressers, Hairstylists, and Cosmetologist
+Hazardous Materials Removal Worker
+Health and Safety Engineers, Except Mining Safety Engineers and Inspector
+Health Education Specialist
+Health Information Technologists and Medical Registrar
+Health Specialties Teachers, Postsecondar
+Health Technologists and Technicians, All Othe
+Healthcare Diagnosing or Treating Practitioners, All Othe
+Healthcare Practitioners and Technical Workers, All Othe
+Healthcare Social Worker
+Healthcare Support Workers, All Othe
+Hearing Aid Specialist
+Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plasti
+Heating, Air Conditioning, and Refrigeration Mechanics and Installer
+Heavy and Tractor-Trailer Truck Driver
+Helpers, Construction Trades, All Othe
+Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setter
+Helpers--Carpenter
+Helpers--Electrician
+Helpers--Extraction Worker
+Helpers--Installation, Maintenance, and Repair Worker
+Helpers--Painters, Paperhangers, Plasterers, and Stucco Mason
+Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitter
+Helpers--Production Worker
+Helpers--Roofer
+Highway Maintenance Worker
+Historian
+History Teachers, Postsecondar
+Hoist and Winch Operator
+Home Appliance Repairer
+Home Health and Personal Care Aide
+Hosts and Hostesses, Restaurant, Lounge, and Coffee Sho
+Hotel, Motel, and Resort Desk Clerk
+Human Resources Assistants, Except Payroll and Timekeepin
+Human Resources Manager
+Human Resources Specialist
+Hydrologic Technician
+Hydrologist
+Industrial Engineering Technologists and Technician
+Industrial Engineer
+Industrial Machinery Mechanic
+Industrial Production Manager
+Industrial Truck and Tractor Operator
+Industrial-Organizational Psychologist
+Information and Record Clerks, All Othe
+Information Security Analyst
+Inspectors, Testers, Sorters, Samplers, and Weigher
+Installation, Maintenance, and Repair Workers, All Othe
+Instructional Coordinator
+Insulation Workers, Floor, Ceiling, and Wal
+Insulation Workers, Mechanica
+Insurance Appraisers, Auto Damag
+Insurance Claims and Policy Processing Clerk
+Insurance Sales Agent
+Insurance Underwriter
+Interior Designer
+Interpreters and Translator
+Interviewers, Except Eligibility and Loa
+Janitors and Cleaners, Except Maids and Housekeeping Cleaner
+Jewelers and Precious Stone and Metal Worker
+Judges, Magistrate Judges, and Magistrate
+Judicial Law Clerk
+Kindergarten Teachers, Except Special Educatio
+Labor Relations Specialist
+Laborers and Freight, Stock, and Material Movers, Han
+Landscape Architect
+Landscaping and Groundskeeping Worker
+Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plasti
+Laundry and Dry-Cleaning Worker
+Law Teachers, Postsecondar
+Lawyer
+Layout Workers, Metal and Plasti
+Legal Secretaries and Administrative Assistant
+Legal Support Workers, All Othe
+Legislator
+Librarians and Media Collections Specialist
+Library Assistants, Clerica
+Library Science Teachers, Postsecondar
+Library Technician
+Licensed Practical and Licensed Vocational Nurse
+Life Scientists, All Othe
+Life, Physical, and Social Science Technicians, All Othe
+Lifeguards, Ski Patrol, and Other Recreational Protective Service Worker
+Light Truck Driver
+Lighting Technician
+Loading and Moving Machine Operators, Underground Minin
+Loan Interviewers and Clerk
+Loan Officer
+Locker Room, Coatroom, and Dressing Room Attendant
+Locksmiths and Safe Repairer
+Locomotive Engineer
+Lodging Manager
+Log Graders and Scaler
+Logging Equipment Operator
+Logging Workers, All Othe
+Logistician
+Machine Feeders and Offbearer
+Machinist
+Magnetic Resonance Imaging Technologist
+Maids and Housekeeping Cleaner
+Mail Clerks and Mail Machine Operators, Except Postal Servic
+Maintenance and Repair Workers, Genera
+Maintenance Workers, Machiner
+Makeup Artists, Theatrical and Performanc
+Management Analyst
+Managers, All Othe
+Manicurists and Pedicurist
+Manufactured Building and Mobile Home Installer
+Marine Engineers and Naval Architect
+Market Research Analysts and Marketing Specialist
+Marketing Manager
+Marriage and Family Therapist
+Massage Therapist
+Material Moving Workers, All Othe
+Materials Engineer
+Materials Scientist
+Mathematical Science Occupations, All Othe
+Mathematical Science Teachers, Postsecondar
+Mathematician
+Meat, Poultry, and Fish Cutters and Trimmer
+Mechanical Door Repairer
+Mechanical Drafter
+Mechanical Engineering Technologists and Technician
+Mechanical Engineer
+Media and Communication Equipment Workers, All Othe
+Media and Communication Workers, All Othe
+Medical and Health Services Manager
+Medical Appliance Technician
+Medical Assistant
+Medical Dosimetrist
+Medical Equipment Preparer
+Medical Equipment Repairer
+Medical Records Specialist
+Medical Scientists, Except Epidemiologist
+Medical Secretaries and Administrative Assistant
+Medical Transcriptionist
+Meeting, Convention, and Event Planner
+Mental Health and Substance Abuse Social Worker
+Merchandise Displayers and Window Trimmer
+Metal Workers and Plastic Workers, All Othe
+Metal-Refining Furnace Operators and Tender
+Meter Readers, Utilitie
+Microbiologist
+Middle School Teachers, Except Special and Career/Technical Educatio
+Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plasti
+Millwright
+Mining and Geological Engineers, Including Mining Safety Engineer
+Miscellaneous Assemblers and Fabricator
+Miscellaneous Construction and Related Worker
+Mixing and Blending Machine Setters, Operators, and Tender
+Mobile Heavy Equipment Mechanics, Except Engine
+Model Makers, Metal and Plasti
+Model Makers, Woo
+Model
+Molders, Shapers, and Casters, Except Metal and Plasti
+Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plasti
+Morticians, Undertakers, and Funeral Arranger
+Motion Picture Projectionist
+Motor Vehicle Operators, All Othe
+Motorboat Mechanics and Service Technician
+Motorboat Operator
+Motorcycle Mechanic
+Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plasti
+Museum Technicians and Conservator
+Music Directors and Composer
+Musical Instrument Repairers and Tuner
+Musicians and Singer
+Natural Sciences Manager
+Network and Computer Systems Administrator
+Neurologist
+New Accounts Clerk
+News Analysts, Reporters, and Journalist
+Nuclear Engineer
+Nuclear Medicine Technologist
+Nuclear Power Reactor Operator
+Nuclear Technician
+Nurse Anesthetist
+Nurse Midwive
+Nurse Practitioner
+Nursing Assistant
+Nursing Instructors and Teachers, Postsecondar
+Obstetricians and Gynecologist
+Occupational Health and Safety Specialist
+Occupational Health and Safety Technician
+Occupational Therapist
+Occupational Therapy Aide
+Occupational Therapy Assistant
+Office and Administrative Support Workers, All Othe
+Office Clerks, Genera
+Office Machine Operators, Except Compute
+Operating Engineers and Other Construction Equipment Operator
+Operations Research Analyst
+Ophthalmic Laboratory Technician
+Ophthalmic Medical Technician
+Ophthalmologists, Except Pediatri
+Opticians, Dispensin
+Optometrist
+Oral and Maxillofacial Surgeon
+Order Clerk
+Orderlie
+Orthodontist
+Orthopedic Surgeons, Except Pediatri
+Orthotists and Prosthetist
+Outdoor Power Equipment and Other Small Engine Mechanic
+Packaging and Filling Machine Operators and Tender
+Packers and Packagers, Han
+Painters, Construction and Maintenanc
+Painting, Coating, and Decorating Worker
+Paper Goods Machine Setters, Operators, and Tender
+Paperhanger
+Paralegals and Legal Assistant
+Paramedic
+Parking Attendant
+Parking Enforcement Worker
+Parts Salesperson
+Passenger Attendant
+Patternmakers, Metal and Plasti
+Patternmakers, Woo
+Paving, Surfacing, and Tamping Equipment Operator
+Payroll and Timekeeping Clerk
+Pediatric Surgeon
+Pediatricians, Genera
+Personal Care and Service Workers, All Othe
+Personal Financial Advisor
+Personal Service Managers, All Othe
+Pest Control Worker
+Pesticide Handlers, Sprayers, and Applicators, Vegetatio
+Petroleum Engineer
+Petroleum Pump System Operators, Refinery Operators, and Gauger
+Pharmacist
+Pharmacy Aide
+Pharmacy Technician
+Philosophy and Religion Teachers, Postsecondar
+Phlebotomist
+Photographer
+Photographic Process Workers and Processing Machine Operator
+Physical Scientists, All Othe
+Physical Therapist Aide
+Physical Therapist Assistant
+Physical Therapist
+Physician Assistant
+Physicians, All Othe
+Physicians, Pathologist
+Physicist
+Physics Teachers, Postsecondar
+Pile Driver Operator
+Pipelayer
+Plant and System Operators, All Othe
+Plasterers and Stucco Mason
+Plating Machine Setters, Operators, and Tenders, Metal and Plasti
+Plumbers, Pipefitters, and Steamfitter
+Podiatrist
+Police and Sheriff'S Patrol Officer
+Political Science Teachers, Postsecondar
+Political Scientist
+Postal Service Clerk
+Postal Service Mail Carrier
+Postal Service Mail Sorters, Processors, and Processing Machine Operator
+Postmasters and Mail Superintendent
+Postsecondary Teachers, All Othe
+Pourers and Casters, Meta
+Power Distributors and Dispatcher
+Power Plant Operator
+Precision Instrument and Equipment Repairers, All Othe
+Prepress Technicians and Worker
+Preschool Teachers, Except Special Educatio
+Pressers, Textile, Garment, and Related Material
+Print Binding and Finishing Worker
+Printing Press Operator
+Private Detectives and Investigator
+Probation Officers and Correctional Treatment Specialist
+Procurement Clerk
+Producers and Director
+Production Workers, All Othe
+Production, Planning, and Expediting Clerk
+Project Management Specialist
+Proofreaders and Copy Marker
+Property Appraisers and Assessor
+Property, Real Estate, and Community Association Manager
+Prosthodontist
+Protective Service Workers, All Othe
+Psychiatric Aide
+Psychiatric Technician
+Psychiatrist
+Psychologists, All Othe
+Psychology Teachers, Postsecondar
+Public Relations Manager
+Public Relations Specialist
+Public Safety Telecommunicator
+Pump Operators, Except Wellhead Pumper
+Purchasing Manager
+Radiation Therapist
+Radio, Cellular, and Tower Equipment Installers and Repairer
+Radiologic Technologists and Technician
+Radiologist
+Rail Car Repairer
+Rail Transportation Workers, All Othe
+Rail Yard Engineers, Dinkey Operators, and Hostler
+Railroad Brake, Signal, and Switch Operators and Locomotive Firer
+Railroad Conductors and Yardmaster
+Rail-Track Laying and Maintenance Equipment Operator
+Real Estate Broker
+Real Estate Sales Agent
+Receptionists and Information Clerk
+Recreation and Fitness Studies Teachers, Postsecondar
+Recreation Worker
+Recreational Therapist
+Recreational Vehicle Service Technician
+Refractory Materials Repairers, Except Brickmason
+Refuse and Recyclable Material Collector
+Registered Nurse
+Rehabilitation Counselor
+Reinforcing Iron and Rebar Worker
+Religious Workers, All Othe
+Reservation and Transportation Ticket Agents and Travel Clerk
+Residential Advisor
+Respiratory Therapist
+Retail Salesperson
+Rigger
+Rock Splitters, Quarr
+Rolling Machine Setters, Operators, and Tenders, Metal and Plasti
+Roof Bolters, Minin
+Roofer
+Rotary Drill Operators, Oil and Ga
+Roustabouts, Oil and Ga
+Sailors and Marine Oiler
+Sales and Related Workers, All Othe
+Sales Engineer
+Sales Manager
+Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Trave
+Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Product
+Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Product
+Sawing Machine Setters, Operators, and Tenders, Woo
+School Bus Monitor
+School Psychologist
+Secondary School Teachers, Except Special and Career/Technical Educatio
+Secretaries and Administrative Assistants, Except Legal, Medical, and Executiv
+Securities, Commodities, and Financial Services Sales Agent
+Security and Fire Alarm Systems Installer
+Security Guard
+Self-Enrichment Teacher
+Semiconductor Processing Technician
+Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tender
+Septic Tank Servicers and Sewer Pipe Cleaner
+Service Unit Operators, Oil and Ga
+Set and Exhibit Designer
+Sewers, Han
+Sewing Machine Operator
+Shampooer
+Sheet Metal Worker
+Ship Engineer
+Shipping, Receiving, and Inventory Clerk
+Shoe and Leather Workers and Repairer
+Shoe Machine Operators and Tender
+Shuttle Drivers and Chauffeur
+Signal and Track Switch Repairer
+Skincare Specialist
+Slaughterers and Meat Packer
+Social and Community Service Manager
+Social and Human Service Assistant
+Social Science Research Assistant
+Social Sciences Teachers, Postsecondary, All Othe
+Social Scientists and Related Workers, All Othe
+Social Work Teachers, Postsecondar
+Social Workers, All Othe
+Sociologist
+Sociology Teachers, Postsecondar
+Software Developer
+Software Quality Assurance Analysts and Tester
+Soil and Plant Scientist
+Solar Photovoltaic Installer
+Sound Engineering Technician
+Special Education Teachers, All Othe
+Special Education Teachers, Kindergarten and Elementary Schoo
+Special Education Teachers, Middle Schoo
+Special Education Teachers, Preschoo
+Special Education Teachers, Secondary Schoo
+Special Effects Artists and Animator
+Speech-Language Pathologist
+Stationary Engineers and Boiler Operator
+Statistical Assistant
+Statistician
+Stockers and Order Filler
+Stonemason
+Structural Iron and Steel Worker
+Structural Metal Fabricators and Fitter
+Substance Abuse, Behavioral Disorder, and Mental Health Counselor
+Substitute Teachers, Short-Ter
+Subway and Streetcar Operator
+Surgeons, All Othe
+Surgical Assistant
+Surgical Technologist
+Survey Researcher
+Surveying and Mapping Technician
+Surveyor
+Switchboard Operators, Including Answering Servic
+Tailors, Dressmakers, and Custom Sewer
+Tank Car, Truck, and Ship Loader
+Taper
+Tax Examiners and Collectors, and Revenue Agent
+Tax Preparer
+Taxi Driver
+Teachers and Instructors, All Othe
+Teaching Assistants, Except Postsecondar
+Teaching Assistants, Postsecondar
+Technical Writer
+Telecommunications Equipment Installers and Repairers, Except Line Installer
+Telecommunications Line Installers and Repairer
+Telemarketer
+Telephone Operator
+Teller
+Terrazzo Workers and Finisher
+Textile Bleaching and Dyeing Machine Operators and Tender
+Textile Cutting Machine Setters, Operators, and Tender
+Textile Knitting and Weaving Machine Setters, Operators, and Tender
+Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tender
+Textile, Apparel, and Furnishings Workers, All Othe
+Therapists, All Othe
+Tile and Stone Setter
+Timing Device Assemblers and Adjuster
+Tire Builder
+Tire Repairers and Changer
+Title Examiners, Abstractors, and Searcher
+Tool and Die Maker
+Tool Grinders, Filers, and Sharpener
+Tour and Travel Guide
+Traffic Technician
+Training and Development Manager
+Training and Development Specialist
+Transit and Railroad Polic
+Transportation Inspector
+Transportation Security Screener
+Transportation Workers, All Othe
+Transportation, Storage, and Distribution Manager
+Travel Agent
+Tree Trimmers and Pruner
+Tutor
+Umpires, Referees, and Other Sports Official
+Underground Mining Machine Operators, All Othe
+Upholsterer
+Urban and Regional Planner
+Ushers, Lobby Attendants, and Ticket Taker
+Veterinarian
+Veterinary Assistants and Laboratory Animal Caretaker
+Veterinary Technologists and Technician
+Waiters and Waitresse
+Watch and Clock Repairer
+Water and Wastewater Treatment Plant and System Operator
+Web and Digital Interface Designer
+Web Developer
+Weighers, Measurers, Checkers, and Samplers, Recordkeepin
+Welders, Cutters, Solderers, and Brazer
+Welding, Soldering, and Brazing Machine Setters, Operators, and Tender
+Wellhead Pumper
+Wind Turbine Service Technician
+Woodworkers, All Othe
+Woodworking Machine Setters, Operators, and Tenders, Except Sawin
+Word Processors and Typist
+Writers and Author
+Zoologists and Wildlife Biologist
