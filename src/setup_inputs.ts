@@ -3,7 +3,7 @@ import './style.css'
 const imported_module = await import('./imports.ts');
 await imported_module.job_titles_loaded;
 
-const { interests, job_titles } = imported_module;
+const { interests, job_titles_single } = imported_module;
 
 const MIN_VALUE=0;
 const MAX_VALUE=20;
@@ -46,12 +46,12 @@ function setup_inputs()
     label.htmlFor=interest_lower;
   }
 
-  console.log(job_titles.length);
-  for(let i=0;i<job_titles.length;i++)
+  console.log(job_titles_single.length);
+  for(let i=0;i<job_titles_single.length;i++)
   {
     let option:HTMLOptionElement=document.createElement("option");
     jobs_datalist.appendChild(option);
-    option.value=job_titles[i];
+    option.value=job_titles_single[i];
   }
 }
 let jobs_datalist=document.getElementById("jobs") as HTMLDataListElement;
