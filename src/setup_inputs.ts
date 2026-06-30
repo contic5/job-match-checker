@@ -34,6 +34,7 @@ function setup_inputs()
 
     let input=document.createElement("input");
     input.type="number";
+    input.value="10";
     input.required=true;
     input.id=interest_lower;
     input_div.appendChild(input);

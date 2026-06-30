@@ -8,6 +8,7 @@ let ride_dictionaries=await get_data("Disneyland Rides.xlsx");
 
 */
 
+const base_url = import.meta.env.BASE_URL
 import readXlsxFile from 'read-excel-file';
 
 export async function handle_data(data:any)
@@ -30,7 +31,7 @@ export async function handle_data(data:any)
 export async function get_data(target_file:string,sheet_name="Data")
 {
     console.log("Awaiting");
-    const dictionaries=await fetch(target_file)
+    const dictionaries=await fetch(`${base_url}${target_file}`)
     .then(response => response.blob())
     .then(blob => readXlsxFile(blob,{sheet:sheet_name}))
     .then(async(rows) => {

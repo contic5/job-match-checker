@@ -5,25 +5,39 @@ await imported_module.job_titles_loaded;
 const {interests,GEMINI_KEY } = imported_module;
 import { GoogleGenAI } from "@google/genai";
 
+import {job_match_json_schema} from "./job_match_schema.ts"
+
 const ai = new GoogleGenAI({apiKey: GEMINI_KEY});
 async function handle_prepared_input()
 {
-  const interaction = await ai.interactions.create({
+  console.log(prepared_input);
+
+  const response = await ai.models.generateContent({
     model: "gemini-3.5-flash",
-    input: prepared_input,
-    generation_config: {
-      thinking_level: "low",
+    contents: prepared_input,
+    config: {
+    thinkingConfig: {
+      thinkingBudget: 0, // or 0 to disable thinking
     },
+    responseMimeType: "application/json",
+    responseSchema: job_match_json_schema,
+  },
   });
-  console.log(interaction);
-  console.log(interaction.output_text);
+
+  console.log("Results");
+  console.log(response);
+  console.log(`Text ${response.text}`);
+  const json_result:object=JSON.parse(response.text as string);
+  console.log("JSON Result");
+  console.log(json_result);
 }
 export function handle_submit(event:Event)
 {
   console.log("Handle Submit");
   event.preventDefault();
 
-  const target_job=document.getElementById("target_job")?.ariaValueMax;
+  const target_job_element=document.getElementById("target_job") as HTMLInputElement;
+  const target_job=target_job_element.value;
   const interests_lower=interests.map(interest=>interest.toLowerCase());
 
   prepared_input="";
