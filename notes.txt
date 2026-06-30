@@ -1,0 +1,11 @@
+Make job match checker based around Bing World Cup Take checker
+
+https://www.bing.com/tools/ai/rate-my-take
+
+Use the ONET Interest Profiler Scores as inputs. Also use the job title as an input.
+https://onetinterestprofiler.org/
+
+https://ai.google.dev/gemini-api/docs/text-generation
+https://ai.google.dev/gemini-api/docs/structured-output#javascript
+
+ADD LOADING 
