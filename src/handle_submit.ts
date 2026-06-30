@@ -30,6 +30,23 @@ async function handle_prepared_input()
   const json_result:object=JSON.parse(response.text as string);
   console.log("JSON Result");
   console.log(json_result);
+
+}
+function increase_dots()
+{
+  dots=(dots+1)%4;
+  document.getElementById("loading_status")!.innerHTML=`Loading${".".repeat(dots)}`;
+}
+function display_loading()
+{
+  document.getElementById("job_form_div")!.style.display="none";
+  document.getElementById("results")!.style.display="inline";
+  document.getElementById("loading_status")!.innerHTML=`Loading`;
+  interval=setInterval(increase_dots,1000);
+}
+function display_results()
+{
+  document.getElementById("results")!.style.display="inline";
 }
 export function handle_submit(event:Event)
 {
@@ -50,8 +67,11 @@ export function handle_submit(event:Event)
   }
   prepared_input+="How good of a fit am I for this job?"
   console.log(prepared_input);
-  handle_prepared_input();
+  //handle_prepared_input();
+  display_loading();
 }
 
+let interval=null;
 let prepared_input="";
+let dots=0;
 export default handle_submit;

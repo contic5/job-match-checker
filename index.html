@@ -10,10 +10,14 @@
   <body>
   <main>
   <h1>Job Match Checker</h1>
+  <div id="results" style="display: none;">
+  <h2 id="loading_status">Results</h2>
+  </div>
 
+  <div id="job_form_div">
   <form id="job_form">
-
-  <h2>Target Job</h2>
+  <h2>Setup</h2>
+  <h3>Target Job</h3>
   <div class="form-floating mb-3">
   <input class="form-control" id="target_job" list="jobs" placeholder="Target Job" required>
   <label for="target_job">Target Job</label>
@@ -21,13 +25,13 @@
 
   <datalist id="jobs"></datalist>
 
-  <h2>O*NET Interest Profiler Scores</h2>
+  <h3>O*NET Interest Profiler Scores</h3>
   <div id="onet_div"></div>
 
   <button id="submit_button" type="submit">Submit</button>
   </form>
-
   </div>
+
   </main>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   <script type="module" src="./src/setup_inputs.ts"></script>
