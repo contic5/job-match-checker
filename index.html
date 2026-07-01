@@ -14,14 +14,14 @@
   <h2 id="loading_status">Loading</h2>
   </div>
   <div id="results" style="display: none;">
-  <h2>Results</h2>
+  <h2 id="form_title"></h2>
   <h3>Score</h3>
   <p id="match_score"></p>
   <h3>Positives</h3>
   <p id="positives"></p>
   <h3>Areas to Improve</h3>
   <p id="areas_to_improve"></p>
-  <button id="reset_form_button"></button>
+  <button id="reset_form_button">Reset</button>
   </div>
 
   <div id="job_form_div">
@@ -46,7 +46,8 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   <script type="module" src="./src/setup_inputs.ts"></script>
   <script type="module">
-  import {handle_submit,reset_form} from "./src/handle_submit.ts";
+  import {handle_submit} from "./src/handle_submit.ts";
+  import {reset_form} from "./src/manage_display.ts";
 
   const form = document.getElementById("job_form");
   if (form) {

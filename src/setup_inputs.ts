@@ -8,6 +8,7 @@ const { interests, job_titles_single } = imported_module;
 const MIN_VALUE=0;
 const MAX_VALUE=20;
 
+//Make sure RIASEC inputs are within valid range.
 function check_valid_input(number_input:HTMLInputElement)
 {
   const current_value = number_input.valueAsNumber;
@@ -24,6 +25,8 @@ function check_valid_input(number_input:HTMLInputElement)
 }
 function setup_inputs()
 {
+
+  //Create input for each RIASEC interest
   for(let interest of interests)
   {
     const interest_lower=interest.toLowerCase();
@@ -32,23 +35,25 @@ function setup_inputs()
     onet_div.appendChild(input_div);
     input_div.classList.add("form-floating","mb-3");
 
+    //Create input and set the inital value to 10
     let input=document.createElement("input");
+    input_div.appendChild(input);
     input.type="number";
     input.value="10";
     input.required=true;
     input.id=interest_lower;
-    input_div.appendChild(input);
     input.classList.add("form-control");
     input.placeholder="0";
     input.addEventListener('input',()=>check_valid_input(input));
 
+    //Add label for input
     let label=document.createElement("label");
-    label.innerHTML=`${interest} (${MIN_VALUE}-${MAX_VALUE})`;
     input_div.appendChild(label);
+    label.innerHTML=`${interest} (${MIN_VALUE}-${MAX_VALUE})`;
     label.htmlFor=interest_lower;
   }
 
-  console.log(job_titles_single.length);
+  //Add all job titles to jobs_datalist.
   for(let i=0;i<job_titles_single.length;i++)
   {
     let option:HTMLOptionElement=document.createElement("option");

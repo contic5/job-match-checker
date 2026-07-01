@@ -1,3 +1,5 @@
+//The result schema that google gemini will use
+
 export const job_match_json_schema= {
   type: "object",
   properties: {

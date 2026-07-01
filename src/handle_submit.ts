@@ -6,6 +6,7 @@ const {interests,GEMINI_KEY } = imported_module;
 import { GoogleGenAI } from "@google/genai";
 
 import {job_match_json_schema} from "./job_match_schema.ts"
+import { display_results,display_loading } from "./manage_display.ts";
 
 const ai = new GoogleGenAI({apiKey: GEMINI_KEY});
 async function handle_prepared_input()
@@ -24,59 +25,24 @@ async function handle_prepared_input()
   },
   });
 
-  console.log("Response received.");
-  console.log(response);
-  console.log(`Text ${response.text}`);
   json_result=JSON.parse(response.text as string);
-  console.log("JSON Result");
-  console.log(json_result);
-  display_results();
-}
-function increase_dots()
-{
-  dots=(dots+1)%4;
-  document.getElementById("loading_status")!.innerHTML=`Loading${".".repeat(dots)}`;
-}
-function display_loading()
-{
-  document.getElementById("job_form_div")!.style.display="none";
-  document.getElementById("loading_div")!.style.display="inline";
-  document.getElementById("loading_status")!.innerHTML=`Loading`;
-  interval=setInterval(increase_dots,1000);
-}
-function display_results()
-{
-  document.getElementById("job_form_div")!.style.display="none";
-  document.getElementById("loading_div")!.style.display="none";
-  document.getElementById("results")!.style.display="inline";
-  let match_score_p=document.getElementById("match_score");
-
-  let match_score=json_result["match_score"];
-  match_score_p!.innerHTML=`${match_score}/100`;
-
-  let positives_p=document.getElementById("positives");
-  positives_p!.innerHTML=json_result["positives"];
-
-  let areas_to_improve_p=document.getElementById("areas_to_improve");
-  areas_to_improve_p!.innerHTML=json_result["areas_to_improve"];
-}
-export function reset_form()
-{
-  document.getElementById("job_form_div")!.style.display="inline";
-  document.getElementById("loading_div")!.style.display="none";
-  document.getElementById("results")!.style.display="none";
+  display_results(target_job,json_result);
 }
 export function handle_submit(event:Event)
 {
-  console.log("Handle Submit");
   event.preventDefault();
 
+  //Get the target job the user entered
   const target_job_element=document.getElementById("target_job") as HTMLInputElement;
-  const target_job=target_job_element.value;
+  target_job=target_job_element.value;
   const interests_lower=interests.map(interest=>interest.toLowerCase());
 
+  //The input that will be sent to Google Gemini
   prepared_input="";
+
+  //Get job title
   prepared_input=`I am interested in becoming a ${target_job}. My RIASEC scores are as follows:\n`;
+  //Get each interest score
   for(let i=0;i<interests.length;i++)
   {
     let score_element=document.getElementById(interests_lower[i]) as HTMLInputElement;
@@ -86,6 +52,7 @@ export function handle_submit(event:Event)
   prepared_input+="How good of a fit am I for this job?"
   console.log(prepared_input);
 
+  //Run Google Gemini and display loading if running gemini, otherwise display a stored result right away.
   if(running_gemini)
   {
     handle_prepared_input();
@@ -93,16 +60,16 @@ export function handle_submit(event:Event)
   }
   else
   {
-    console.warn("Using Sroted Google Gemini Response.")
-    display_results();
+    console.warn("Using Stored Google Gemini Response.")
+    display_results(target_job,json_result);
   }
 }
 
 const running_gemini=false;
-let interval=null;
+let target_job="Actor";
 
 let prepared_input="";
-let dots=0;
+
 let json_result: any = {
     "match_score": 60,
     "positives": "Your Artistic score of 10 matches the primary interest area for Actors, meaning you likely possess the creativity, self-expression, and appreciation for the arts required for the craft. Your equal Social and Enterprising scores also support the networking, collaboration, and self-promotional aspects of an acting career.",

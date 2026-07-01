@@ -10,6 +10,7 @@ export let job_info:any[]=[];
 
 let load_data_promise: Promise<void> | null = null;
 
+//Convert each job from single tense to plural tense
 function convert_to_single(job_title:string)
 {
     let words=job_title.split(" ");
@@ -24,6 +25,7 @@ function convert_to_single(job_title:string)
 }
 export async function load_data(): Promise<void>
 {
+    //If the data has already been loaded, then stop here
     if(load_data_promise)
     {
         return load_data_promise;
@@ -31,7 +33,10 @@ export async function load_data(): Promise<void>
 
     load_data_promise = (async () =>
     {
+        //Load the data from the Career Onestop Excel file
         job_info=await get_data("Career_Onestop_Info.xlsx","Data");
+
+        //Get the job titles and convert them to singular tense
         job_titles = job_info.map((job: any) => job["Occupation"]);
         for(let job_title of job_titles)
         {

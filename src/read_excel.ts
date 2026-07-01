@@ -31,18 +31,12 @@ export async function handle_data(data:any)
 export async function get_data(target_file:string,sheet_name="Data")
 {
     console.log("Awaiting");
-    const dictionaries=await fetch(`${base_url}${target_file}`)
-    .then(response => response.blob())
-    .then(blob => readXlsxFile(blob,{sheet:sheet_name}))
-    .then(async(rows) => {
-      // `rows` is an array of rows
-      // each row being an array of cells
-      console.log("Await done");
-      const data_inner= await handle_data(rows);
-      console.log("Dictionary");
-      console.log(data_inner);
-      return data_inner;
-    })
+
+    const response=await fetch(`${base_url}${target_file}`);
+    const blob=await response.blob();
+    const rows=await readXlsxFile(blob,{sheet:sheet_name});
+    const dictionaries= await handle_data(rows);
+
     console.log(dictionaries);
     return dictionaries;
 }
