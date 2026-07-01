@@ -9,3 +9,5 @@ https://ai.google.dev/gemini-api/docs/text-generation
 https://ai.google.dev/gemini-api/docs/structured-output#javascript
 
 ADD LOADING 
+
+Here is a crucial realization that will alter your architecture: You cannot deploy an Express backend to GitHub Pages. GitHub Pages only hosts static files (HTML, CSS, and client-side JavaScript). It does not run a Node.js server environment, meaning your app.listen() code will not execute, and you cannot hide a secret key there.
