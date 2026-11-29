@@ -93,3 +93,4 @@ package-lock.json
 *.env
 
 *.yml
+.vercel

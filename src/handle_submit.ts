@@ -2,30 +2,23 @@
 const imported_module = await import('./imports.ts');
 await imported_module.job_titles_loaded;
 
-const {interests,GEMINI_KEY } = imported_module;
-import { GoogleGenAI } from "@google/genai";
+const {interests} = imported_module;
 
 import {job_match_json_schema} from "./job_match_schema.ts"
 import { display_results,display_loading } from "./manage_display.ts";
 
-const ai = new GoogleGenAI({apiKey: GEMINI_KEY});
 async function handle_prepared_input()
 {
-  console.log("Getting response from Google Gemini.");
-
-  const response = await ai.models.generateContent({
-    model: "gemini-3.5-flash",
-    contents: prepared_input,
-    config: {
-    thinkingConfig: {
-      thinkingBudget: 0, // or 0 to disable thinking
+  const json_result=await fetch("/api/gemini",{
+    method:"POST",
+    headers: {
+      "Content-Type": "application/json",
     },
-    responseMimeType: "application/json",
-    responseSchema: job_match_json_schema,
-  },
-  });
-
-  json_result=JSON.parse(response.text as string);
+    body: JSON.stringify({
+      prepared_input:prepared_input,
+      job_match_json_schema:job_match_json_schema,
+    }),
+  })
   display_results(target_job,json_result);
 }
 export function handle_submit(event:Event)
@@ -65,7 +58,7 @@ export function handle_submit(event:Event)
   }
 }
 
-const running_gemini=false;
+const running_gemini=true;
 let target_job="Actor";
 
 let prepared_input="";

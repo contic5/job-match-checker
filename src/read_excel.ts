@@ -8,8 +8,7 @@ let ride_dictionaries=await get_data("Disneyland Rides.xlsx");
 
 */
 
-const base_url = import.meta.env.BASE_URL
-import readXlsxFile from 'read-excel-file';
+import readExcelFile from 'read-excel-file/browser';
 
 export async function handle_data(data:any)
 {
@@ -25,18 +24,37 @@ export async function handle_data(data:any)
         }
         dictionaries.push(dictionary);
     }
-    console.log(dictionaries);
     return dictionaries;
 }
-export async function get_data(target_file:string,sheet_name="Data")
+async function get_target_sheet(sheets:any,sheet_name:string)
 {
-    console.log("Awaiting");
-
-    const response=await fetch(`${base_url}${target_file}`);
+    for(let i=0;i<sheets.length;i++)
+    {
+        if(sheets[i]["sheet"]==sheet_name)
+        {
+            return sheets[i];
+        }
+    }
+    return null;
+}
+//Get data from Excel sheet
+export async function get_data(target_file:string,sheet_name="Data",start_row=1)
+{
+    const response=await fetch(target_file);
     const blob=await response.blob();
-    const rows=await readXlsxFile(blob,{sheet:sheet_name});
-    const dictionaries= await handle_data(rows);
+    // cast options to any to avoid TypeScript type mismatch for the 'sheet' property
+    const sheets=await readExcelFile(blob) as any;
+   
+    const sheet=await get_target_sheet(sheets,sheet_name);
+    let data=sheet["data"];
 
-    console.log(dictionaries);
+    //Only keep data from start_row-1 to data.length.
+    data=data.slice(start_row-1,data.length);
+
+    //Convert array data to dictionaries
+    const dictionaries=await handle_data(data);
+    
     return dictionaries;
 }
+
+export default get_data;

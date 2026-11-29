@@ -2,8 +2,6 @@ import {get_data} from './read_excel.ts';
 
 export const interests:string[]=["Realistic","Investigative","Artistic","Social","Enterprising","Conventional"];
 
-export const GEMINI_KEY = import.meta.env.VITE_GEMINI; 
-
 export let job_titles:string[]=[];
 export let job_titles_single:string[]=[];
 export let job_info:any[]=[];
