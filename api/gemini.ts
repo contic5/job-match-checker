@@ -32,7 +32,12 @@ export default async function handler(req:any, res:any)
         schema: job_match_json_schema
       },
     });
-
+    
+    console.log("Interaction");
+    console.log(interaction);
+    console.log("Interaction Output Text");
+    console.log(interaction.output_text);
+    
     res.status(200).json({output_parsed: JSON.parse(interaction.output_text as string)});
   }
   catch (error)

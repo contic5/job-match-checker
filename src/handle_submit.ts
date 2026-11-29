@@ -9,7 +9,7 @@ import { display_results,display_loading } from "./manage_display.ts";
 
 async function handle_prepared_input()
 {
-  const json_result=await fetch("/api/gemini",{
+  const response:any=await fetch("/api/gemini",{
     method:"POST",
     headers: {
       "Content-Type": "application/json",
@@ -19,7 +19,13 @@ async function handle_prepared_input()
       job_match_json_schema:job_match_json_schema,
     }),
   })
-  display_results(target_job,json_result);
+
+  const json_result=await response.json();
+
+  console.log("Results");
+  console.log(json_result);
+  console.log(json_result.output_parsed);
+  display_results(target_job,json_result.output_parsed);
 }
 export function handle_submit(event:Event)
 {
